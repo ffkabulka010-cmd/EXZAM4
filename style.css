@@ -2,6 +2,8 @@
     margin: 0;
 }
 body{
+    max-width: 1513px;
+    margin: auto ;
    font-family: 'Roboto', sans-serif;
 }
 .surati2{
@@ -174,8 +176,90 @@ span{
   }
   .salom13 a{
     font-size: 20px;
-     
+     color: grey;
   }
   .salom13 span{
     color: #FF903B;
+  }
+  .salom14{
+    margin-top: 30px;
+    margin-left: 870px;
+    text-align: start;
+    width: 500px;
+    height: 70px;
+    box-shadow: inset 0px 0px 10px 1px #000000;
+  }
+  .salom14 img{
+    margin-top: 20px;
+  }
+  .salom14 a{
+    margin-left: 10px;
+    font-size: 20px;
+    margin-top: -10px;
+  }
+  .salom16{
+      color: #ffffff;
+    font-size: 20px;    
+ background-color: #FF9524;
+    width: 200px;
+    height: 50px;
+     border: none;
+  }
+   .salom17{
+    color: #ffffff;
+    font-size: 20px;
+ background-color:#FF3B3B;
+    width: 200px;
+    height: 50px;
+    border: none;
+  }
+  .salom15{
+    margin-left: 900px;
+    margin-top: 30px;
+  }
+  .salom19{
+    width: 100%;
+    margin-top: 50px;   
+    height: 510px;
+  }
+  .salom20{
+   width: 700px;
+   height: 200px;
+   background-color: white  ;
+ position: absolute;
+ margin-top: -300px;
+ margin-left: 400px;
+ border-radius: 20px;
+  }
+  .salom21{
+    margin-top: -70px;
+    margin-left: 300px;
+  }
+  .salom22{
+    position: absolute;
+    margin-left: 180px;
+  }
+    .salom23{
+    position: absolute;
+    margin-left: -514px;
+  }
+  .salom24{
+    position: absolute;
+    margin-left: 280px;
+     z-index: 11;
+     margin-top: 70px;
+  }
+    .salom25{
+    position: absolute;
+    margin-left: -420px;
+     z-index: 11;
+     margin-top: 70px;
+  }
+  .salom26{
+    font-size: 50px;
+position: absolute;
+    margin-top: 100px;
+    margin-left: 500px;
+    color: #FF903B;
+    border-bottom: 7px solid #FF903B;
   }
