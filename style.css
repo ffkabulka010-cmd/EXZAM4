@@ -1,41 +1,50 @@
-*{
+* {
     margin: 0;
 }
-body{
-   font-family: 'Roboto', sans-serif;
+
+body {
+    max-width: 1513px;
+    margin: auto;
+    font-family: 'Roboto', sans-serif;
 }
-.surati2{
+
+.surati2 {
     width: 100%;
-    position:  absolute;
+    position: absolute;
     margin-top: -150px;
 }
-.surati3{
+
+.surati3 {
     width: 900px;
-    position:  absolute;
+    position: absolute;
     margin-top: -700px;
     margin-left: 500px;
 }
-.surati4{
-     width: 100%;
+
+.surati4 {
+    width: 100%;
 }
-.surati5{
-    
-    position:  absolute;
+
+.surati5 {
+
+    position: absolute;
     margin-top: -250px;
     margin-left: 100px;
 }
-.opwi{
+
+.opwi {
     display: flex;
     justify-content: space-around;
     color: #ffffff;
-  position: absolute;
+    position: absolute;
     margin-top: 20px;
     padding: 10px;
     gap: 20px;
     margin-left: 300px;
 }
-.salom2{
-    position:  absolute;
+
+.salom2 {
+    position: absolute;
     width: 100px;
     margin-left: 100px;
     padding: 10px;
@@ -43,139 +52,449 @@ body{
     box-shadow: 1px 1px 5px 1px #000000;
     border-radius: 40%;
 }
-.salom3 h1{
-    position:  absolute;
+
+.salom3 h1 {
+    position: absolute;
     margin-top: 200px;
     font-size: 50px;
-   color: #ffffff;
+    color: #ffffff;
     margin-left: 100px;
 }
-.knopka{
-    position:  absolute;
+
+.knopka {
+    position: absolute;
     padding: 5px 10px;
     margin-left: 800px;
     border: none;
     border-radius: 10px;
     margin-top: -10px;
 }
-.knopka1{
-    position:  absolute;
+
+.knopka1 {
+    position: absolute;
     padding: 5px 10px;
     margin-left: 1020px;
     border: none;
     border-radius: 10px;
-    margin-top:-10px;
+    margin-top: -10px;
     background-color: #FF903B;
 }
-span{
+
+span {
     color: #FF903B;
     border-bottom: 5px solid #FF903B;
 }
-.surati6{
+
+.surati6 {
     position: absolute;
-    margin-top:-650px;
+    margin-top: -650px;
     z-index: 11;
     margin-left: 700px;
 }
-.surati7{
+
+.surati7 {
     position: absolute;
-    margin-top:-650px;
+    margin-top: -650px;
     z-index: 11;
     margin-left: 70px;
 }
-.surati8{
+
+.surati8 {
     position: absolute;
-    margin-top:-600px;
+    margin-top: -600px;
     z-index: 11;
     margin-left: 700px;
 }
-.surati9{
+
+.surati9 {
     position: absolute;
-    margin-top:-300px;
+    margin-top: -300px;
     z-index: 11;
     margin-left: 1200px;
 }
-.surati10{
+
+.surati10 {
     position: absolute;
-    margin-top:-600px;
+    margin-top: -600px;
     z-index: 11;
     margin-left: 1110px;
 }
-.surati11{
+
+.surati11 {
     position: absolute;
-    margin-top:-300px;
+    margin-top: -300px;
     z-index: 11;
     margin-left: 100px;
 }
 
-.salom5{
+.salom5 {
 
- text-align: start;
+    text-align: start;
     display: flex;
-   gap: 20px;
+    gap: 20px;
     margin-left: 100px;
 }
-.salom6{
-        border-radius: 20px;
+
+.salom6 {
+    border-radius: 20px;
     width: 200px;
     height: 100px;
     background-color: #ffffff;
     box-shadow: inset 0px 0px 10px 1px #000000;
     margin-top: 100px;
 }
-.salom7{
-        border-radius: 20px;
+
+.salom7 {
+    border-radius: 20px;
     width: 200px;
     height: 100px;
-    background-color:#FFFFFF;
-   box-shadow: inset 0px 0px 10px 1px #000000   ;
-    margin-top: 100px;
-}
-.salom8{
-        border-radius: 20px;
-    width: 200px;
-    height: 100px;
-    background-color:#09BBFE;
+    background-color: #FFFFFF;
     box-shadow: inset 0px 0px 10px 1px #000000;
     margin-top: 100px;
 }
-.salom{
+
+.salom8 {
+    border-radius: 20px;
+    width: 200px;
+    height: 100px;
+    background-color: #09BBFE;
+    box-shadow: inset 0px 0px 10px 1px #000000;
+    margin-top: 100px;
+}
+
+.salom {
     margin-top: 20px;
     padding: 10px;
 }
- .salomm{
-    position:  absolute;
+
+.salomm {
+    position: absolute;
     margin-top: -50px;
     margin-left: 60px;
     color: #787575;
- }
-  .salom11{
+}
+
+.salom11 {
     margin-top: 20px;
     margin-left: 200px;
-  }
-  .salom12 h1{
+}
+
+.salom12 h1 {
     margin-top: -600px;
     margin-left: 900px;
     font-size: 40px;
     border-bottom: 5px solid #FF903B;
     width: 300px;
-  }
-   .salom12 p{
-   text-align: center;
+}
+
+.salom12 p {
+    text-align: center;
     margin-left: 600px;
     font-size: 20px;
-   color: #787575;
-   padding: 10px;
-  }
-  .salom13{
+    color: #787575;
+    padding: 10px;
+}
+
+.salom13 {
     padding: 10px;
     margin-top: 20px;
     margin-left: 860px;
-  }
-  .salom13 a{
+}
+
+.salom13 a {
     font-size: 20px;
-     
-  }
-  .salom13 span{
+    color: grey;
+}
+
+.salom13 span {
     color: #FF903B;
-  }
+}
+
+.salom14 {
+    margin-top: 30px;
+    margin-left: 870px;
+    text-align: start;
+    width: 500px;
+    height: 70px;
+    box-shadow: inset 0px 0px 10px 1px #000000;
+}
+
+.salom14 img {
+    margin-top: 20px;
+}
+
+.salom14 a {
+    margin-left: 10px;
+    font-size: 20px;
+    margin-top: -10px;
+}
+
+.salom16 {
+    color: #ffffff;
+    font-size: 20px;
+    background-color: #FF9524;
+    width: 200px;
+    height: 50px;
+    border: none;
+}
+
+.salom17 {
+    color: #ffffff;
+    font-size: 20px;
+    background-color: #FF3B3B;
+    width: 200px;
+    height: 50px;
+    border: none;
+}
+
+.salom15 {
+    margin-left: 900px;
+    margin-top: 30px;
+}
+
+.salom19 {
+    width: 100%;
+    margin-top: 50px;
+    height: 510px;
+}
+
+.salom20 {
+    width: 700px;
+    height: 200px;
+    background-color: white;
+    position: absolute;
+    margin-top: -300px;
+    margin-left: 400px;
+    border-radius: 20px;
+}
+
+.salom21 {
+    margin-top: -70px;
+    margin-left: 300px;
+}
+
+.salom22 {
+    position: absolute;
+    margin-left: 180px;
+}
+
+.salom23 {
+    position: absolute;
+    margin-left: -514px;
+}
+
+.salom24 {
+    position: absolute;
+    margin-left: 280px;
+    z-index: 11;
+    margin-top: 70px;
+}
+
+.salom25 {
+    position: absolute;
+    margin-left: -420px;
+    z-index: 11;
+    margin-top: 70px;
+}
+
+.salom26 {
+    font-size: 50px;
+    position: absolute;
+    margin-top: 100px;
+    margin-left: 500px;
+    color: #FF903B;
+    border-bottom: 7px solid #FF903B;
+}
+
+.salom27 {
+    text-align: center;
+    position: absolute;
+    margin-top: -250px;
+    margin-left: 490px;
+    color: #787575;
+}
+
+.salom28 {
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.salom31 {
+    margin-left: -390px;
+}
+
+.salom35 {
+    margin-left: 800px;
+    margin-top: -800px;
+}
+
+.salom32 {
+    position: absolute;
+    margin-left: -400px;
+    margin-top: -300px;
+}
+
+.salom33 {
+    position: absolute;
+    margin-left: -400px;
+    margin-top: -500px;
+}
+
+.salom34 {
+    position: absolute;
+    margin-left: 800px;
+    margin-top: -300px;
+}
+
+.salom36 {
+    position: absolute;
+    margin-left: -100px;
+    margin-top: -300px;
+}
+
+.salom37 {
+    position: absolute;
+    margin-left: -100px;
+    margin-top: -20px;
+}
+
+.salom38 {
+    position: absolute;
+    margin-left: 800px;
+    margin-top: -300px;
+}
+
+.salom39 {
+    position: absolute;
+    margin-left: 900px;
+    margin-top: -470px;
+}
+
+.salom31 {
+    margin-top: 100px;
+    margin-left: 60px;
+}
+
+.salom40 {
+    text-align: center;
+}
+
+.salom41 {
+    margin-top: 100px;
+    text-align: center;
+    color: #ffffff;
+    width: 350px;
+    height: 70px;
+    background-color: #07D7FE;
+    border-radius: 0px 120px 0px 120px;
+ 
+}
+
+.salom43 {
+    margin-top: 100px;
+    text-align: center;
+    color: #ffffff;
+    width: 350px;
+    height: 70px;
+    background-color: #DC8EFD;
+    border-radius: 0px 120px 0px 120px;
+
+}
+
+.salom44 {
+    margin-top: 100px;
+    text-align: center;
+    color: #ffffff;
+    width: 350px;
+    height: 70px;
+    background-color: #FE8682;
+    border-radius: 0px 120px 0px 120px;
+
+}
+
+.salom41 h2 {
+    position: absolute;
+    margin-top: 30px;
+    margin-left: 100px;
+}
+
+.salom42 {
+
+    border: none;
+    width: 350px;
+    height: 520px;
+    background-color: #ffffff;
+    box-shadow: inset 0px 0px 10px 1px #000000;
+  border-radius: 0px 0px 0px 70px;
+}
+
+.salom40 {
+    gap: 20px;
+    display: flex;
+    margin-left: 300px;
+}
+
+.salom45 {
+    font-size: 20px;
+    text-align: center;
+    color: #787575;
+    display: flex;
+    gap: 20px;
+    margin-left: 300px;
+}
+
+.salom45 h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.salom50 {
+    display: flex;
+    text-align: center;
+    gap: 50px;
+    margin-top: -170px;
+    margin-left: 250px;
+}
+
+.salom51 {
+    margin-top: 100px;
+    text-align: center;
+    color: #ffffff;
+    width: 350px;
+    height: 70px;
+    background-color: #FF9B06;
+    border-radius: 0px 0px 0px 120px;
+    margin-left: 50px;
+position: absolute;
+}
+
+.salom53 {
+    margin-top: 100px;
+    text-align: center;
+    color: #ffffff;
+    width: 350px;
+    height: 70px;
+  background-color: #FF9B06;
+    border-radius: 0px 0px 0px 120px;
+ position: absolute;
+ margin-left: 790px;
+  
+}
+
+.salom54 {
+    margin-top: 100px;
+    text-align: center;
+    color: #ffffff;
+    width: 350px;
+    height: 70px;
+    background-color: #FF9B06;
+    border-radius: 0px 0px 0px 100px;
+margin-left: 420px;
+}
+
+.salom41 h2 {
+    position: absolute;
+    margin-top: 30px;
+    margin-left: 100px;
+}
